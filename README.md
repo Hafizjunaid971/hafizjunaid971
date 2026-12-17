@@ -2,14 +2,6 @@
 
 ### Senior Full Stack Developer \| .NET Core \| Angular \| React \| Fintech Integrations
 
-```{=html}
-<p align="left">
-```
-`<a href="https://hafizjunaid-59bc2.web.app/" target="_blank">`{=html}🌐
-Live Portfolio`</a>`{=html}
-```{=html}
-</p>
-```
 I'm a Senior Software Engineer with **5+ years of experience**
 designing, developing, and delivering enterprise-grade web applications.
 I specialize in building scalable full-stack solutions using **ASP.NET
@@ -148,20 +140,26 @@ the United States.
   [DENSUB Dental App](https://densub.com/)                     Dental management       Node.js, Express.js,
                                                                covering patient        MongoDB, Angular
                                                                records, appointments,  
-                                                               billing, and staff      
-                                                               management.             
+                                                                [Poultry Farm Management System]
+Description: A full-stack poultry farm management and financial ledger application designed to manage daily farm operations, purchases, sales, expenses, livestock weight records, supplier transactions, and financial reporting. Includes Excel data import, ledger management, automated calculations, and savings/profit tracking to help maintain accurate farm records.
 
-  [School Management --- GBPS                                  Student, staff, and fee ASP.NET Core, React,
-  APWA](https://apwaschool-wzbh.vercel.app/)                   management with Excel   SQL Server
-                                                               import/export and       
-                                                               reporting.              
+Key Features:
+- Daily poultry farm ledger management.
+- Supplier purchase and livestock weight tracking.
+- Sales, expenses, and transaction management.
+- Monthly financial reports and savings calculations.
+- Excel import/export for historical records.
+- Data validation and duplicate transaction prevention.
+Technologies: MERN Stack, React, Node.js, Express.js, MongoDB, Excel Integration.
+
+Live Project: Alithakur Poultry Group
 
   [GB Dumbling Corner](https://gb-dumbling-2iol.vercel.app/)   Online ordering,        MERN Stack
                                                                shopping cart, product  
                                                                management, and Cash on 
                                                                Delivery.               
 
-  [Azhar Milk Shop](https://azhar-milk-shop-2p75.vercel.app/)  Milk shop management,   MERN Stack
+  [Ashfaq Milk Shop](https://ashfaqmilkfarm-km6y.vercel.app/login/)  Milk shop management,   MERN Stack
                                                                stock points, sales,    
                                                                inventory, and order    
                                                                management.             
