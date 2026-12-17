@@ -2,6 +2,13 @@
 <h3 align="center">Senior Full Stack Developer | .NET Core | Angular | React | Fintech Integrations</h3>
 
 <p align="center">
+  <a href="https://hafizjunaid-59bc2.web.app/">Portfolio</a> •
+  <a href="https://github.com/Hafizjunaid971">GitHub</a> •
+  <a href="https://www.linkedin.com/in/hafiz-junaid-ahmed-ansari-118984a0/">LinkedIn</a> •
+  <a href="mailto:Hafizjunaid971@gmail.com">Email</a>
+</p>
+
+<p align="center">
   Senior Software Engineer with 5+ years of experience designing, developing, and delivering enterprise-grade web applications.
 </p>
 
@@ -13,7 +20,7 @@ I am a Senior Software Engineer specializing in full-stack development, enterpri
 
 My experience includes financial services, asset management, automotive finance, healthcare, attendance management, and business applications for organizations and clients across Pakistan, South Korea, Australia, and the United States.
 
-- 5+ years of professional software development experience.
+- **5+ years** of professional software development experience.
 - Strong experience in backend API development and frontend application development.
 - Hands-on experience with Kuickpay, IBFT, Raast, OTP, and real-time financial data integrations.
 - Interested in clean architecture, system design, scalable applications, and solving real-world business problems.
@@ -69,22 +76,22 @@ My experience includes financial services, asset management, automotive finance,
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Faysal Asset Management** | Onboarding workflows, OTP, email services, Kuickpay, IBFT, Raast, and real-time financial data integration. | .NET Core, Angular, SQL Server |
-| **HBL Asset Management** | Dashboard enhancements, rate alerts, dark mode, and multilingual functionality. | .NET Core, Angular, SQL Server |
-| **Mercedes-Benz Korea & Australia** | Auto Finance Customer Services Interface and automotive finance application modules. | .NET, React, SQL Server |
+| [Faysal Asset Management](https://uat-ff.letspingup.com/) | Onboarding workflows, OTP, email services, Kuickpay, IBFT, Raast, and real-time financial data integration. | .NET Core, Angular, SQL Server |
+| [HBL Asset Management](https://hblasset.com/) | Dashboard enhancements, rate alerts, dark mode, and multilingual functionality. | .NET Core, Angular, SQL Server |
+| [Mercedes-Benz Korea & Australia](https://www.netsoltech.com/) | Auto Finance Customer Services Interface and automotive finance application modules. | .NET, React, SQL Server |
 | **NetSol Protrack** | Internal project management platform with task tracking, sprint planning, and collaboration features. | Angular 17, .NET 7, NGRX, SQL Server |
 
 ### Web & Management Applications
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Western Clinic Hospital Management** | Hospital workflows, patient records, doctor scheduling, role-based access, and invoicing. | .NET, Angular, PostgreSQL |
-| **Frames Attendance System** | Attendance tracking, reporting, and role-based dashboards for administrators, managers, schools, and employees. | .NET, Angular, SQL |
-| **DENSUB Dental App** | Dental management system covering patient records, appointments, billing, and staff management. | Node.js, Express.js, MongoDB, Angular |
-| **Alithakur Poultry Group** | Poultry farm management and financial ledger system for daily transactions, supplier purchases, livestock weight records, sales, expenses, and monthly financial reports. Includes Excel import/export, automated financial calculations, savings tracking, and data validation to help maintain accurate records. | MERN Stack (MongoDB, Express.js, React, Node.js), Excel Integration |
-| **GB Dumbling Corner** | Online ordering platform with shopping cart, product management, and Cash on Delivery. | MERN Stack |
-| **Ashfaq Milk Shop** | Milk shop management system covering stock points, sales, inventory, and order management. | MERN Stack |
-| **AI ChatBot** | Full-stack AI assistant for coding, writing, and everyday questions. | .NET Core, Angular |
+| [Western Clinic Hospital Management](https://hospital-project-iota-six.vercel.app/) | Hospital workflows, patient records, doctor scheduling, role-based access, and invoicing. | .NET, Angular, PostgreSQL |
+| [Frames Attendance System](https://frames-app-nine.vercel.app/) | Attendance tracking, reporting, and role-based dashboards for administrators, managers, schools, and employees. | .NET, Angular, SQL |
+| [DENSUB Dental App](https://densub.com/) | Dental management system covering patient records, appointments, billing, and staff management. | Node.js, Express.js, MongoDB, Angular |
+| [Alithakur Poultry Group](https://alithakurpoultrygroup.com/) | Poultry farm management and financial ledger system for daily transactions, supplier purchases, livestock weight records, sales, expenses, and monthly financial reports. Includes Excel import/export, automated financial calculations, savings tracking, and data validation to help maintain accurate records. | MERN Stack (MongoDB, Express.js, React, Node.js), Excel Integration |
+| [GB Dumbling Corner](https://gb-dumbling-2iol.vercel.app/) | Online ordering platform with shopping cart, product management, and Cash on Delivery. | MERN Stack |
+| [Ashfaq Milk Shop](https://ashfaqmilkfarm-km6y.vercel.app/login/) | Milk shop management system covering stock points, sales, inventory, and order management. | MERN Stack |
+| [AI ChatBot](https://junaid-gpt.vercel.app/) | Full-stack AI assistant for coding, writing, and everyday questions. | .NET Core, Angular |
 
 ---
 
@@ -107,9 +114,17 @@ My experience includes financial services, asset management, automotive finance,
 
 ---
 
-## Contact
+## Let's Connect
 
-**Hafiz Junaid Ahmed Ansari**  
-Senior Full Stack Developer  
-Karachi, Pakistan
+- **Portfolio:** [hafizjunaid-59bc2.web.app](https://hafizjunaid-59bc2.web.app/)
+- **GitHub:** [github.com/Hafizjunaid971](https://github.com/Hafizjunaid971)
+- **LinkedIn:** [Hafiz Junaid Ahmed Ansari](https://www.linkedin.com/in/hafiz-junaid-ahmed-ansari-118984a0/)
+- **Email:** [Hafizjunaid971@gmail.com](mailto:Hafizjunaid971@gmail.com)
+- **Location:** Karachi, Pakistan
 
+---
+
+<p align="center">
+  <b>Thank you for visiting my profile!</b><br>
+  Let's build something meaningful together. 🚀
+</p>
