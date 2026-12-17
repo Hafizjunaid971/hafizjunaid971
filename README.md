@@ -207,13 +207,3 @@ freelance projects.
 -   💻 **GitHub:** [Visit my GitHub](https://github.com/)
 -   📍 **Location:** Karachi, Pakistan
 
-------------------------------------------------------------------------
-
-```{=html}
-<p align="center">
-```
-`<b>`{=html}Thanks for visiting my profile!`</b>`{=html}`<br>`{=html}
-Let's build something meaningful together. 🚀
-```{=html}
-</p>
-```
